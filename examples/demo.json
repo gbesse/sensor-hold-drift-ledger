@@ -1,0 +1,13 @@
+{
+  "values": [
+    10,
+    10,
+    10,
+    null,
+    10,
+    10,
+    11
+  ],
+  "minimum_length": 3,
+  "tolerance": 0
+}

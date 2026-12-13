@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Repérer les longues valeurs figées dans un journal de capteurs', 'en': 'Find long held values in sensor logs', 'es': 'Detectar valores congelados prolongados en registros de sensores'}
